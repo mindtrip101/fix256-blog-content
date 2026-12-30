@@ -84,6 +84,17 @@
       "html_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-html/power-automate-zapier-or-free-ai-agent.html"
     },
     {
+      "title": "Passkeys for a Small Office: Replace Text Code MFA in Time",
+      "slug": "passkeys-small-office-microsoft-text-mfa",
+      "date": "2026-12-30",
+      "description": "Microsoft is ending its text and voice MFA for most work accounts in February 2027. Follow this simple plan to move your small office to passkeys.",
+      "path": "/blog/passkeys-small-office-microsoft-text-mfa",
+      "sources": [],
+      "markdown_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts/passkeys-small-office-microsoft-text-mfa.md",
+      "json_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-json/passkeys-small-office-microsoft-text-mfa.json",
+      "html_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-html/passkeys-small-office-microsoft-text-mfa.html"
+    },
+    {
       "title": "SMTP Basic Auth Shutoff: What Small Offices Should Do",
       "slug": "microsoft-365-smtp-basic-auth-shutoff-2027",
       "date": "2026-12-30",
