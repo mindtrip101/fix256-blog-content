@@ -1,0 +1,87 @@
+{
+  "site": "https://www.fix256.com",
+  "feed": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts.json",
+  "generated_at": "2026-12-30T15:19:49Z",
+  "posts": [
+    {
+      "title": "Power Automate, Zapier, or a Free AI Agent? Picking the Safest Way to Automate a Small Office",
+      "slug": "power-automate-zapier-or-free-ai-agent",
+      "date": "2026-12-30",
+      "description": "Compare Power Automate, Zapier, and free AI agents on updates, sign-in, and data control, and use a simple approval checklist for your small office.",
+      "path": "/blog/power-automate-zapier-or-free-ai-agent",
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        },
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "label": "Microsoft Learn, Power Platform updates and maintenance",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/policies-communications"
+        },
+        {
+          "label": "Zapier Help, What is Zapier",
+          "url": "https://help.zapier.com/hc/en-us/articles/37518970271245-What-is-Zapier"
+        },
+        {
+          "label": "Zapier Security and Compliance",
+          "url": "https://zapier.com/security-compliance"
+        },
+        {
+          "label": "Microsoft Learn, Power Automate sign in",
+          "url": "https://learn.microsoft.com/en-us/power-automate/sign-up-sign-in"
+        },
+        {
+          "label": "Microsoft Learn, Power Platform identity and access management",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/adoption/conditional-access"
+        },
+        {
+          "label": "Zapier Help, single sign-on with SAML",
+          "url": "https://help.zapier.com/hc/en-us/articles/8496279747085-Set-up-single-sign-on-with-SAML"
+        },
+        {
+          "label": "Microsoft Learn, Power Platform data residency",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency"
+        },
+        {
+          "label": "Zapier Data Privacy Overview",
+          "url": "https://zapier.com/legal/data-privacy"
+        },
+        {
+          "label": "Microsoft Trust Center, data management",
+          "url": "https://www.microsoft.com/en-us/trust-center/privacy/data-management"
+        },
+        {
+          "label": "Microsoft Learn, Power Platform data policies",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention"
+        },
+        {
+          "label": "Microsoft Learn, managing Power Automate flows when the owner leaves",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org"
+        },
+        {
+          "label": "Zapier data pledge to customers",
+          "url": "https://zapier.com/legal/customer-data-pledge"
+        },
+        {
+          "label": "Zapier Help, connecting app accounts",
+          "url": "https://help.zapier.com/hc/en-us/articles/8496258785421-Connect-your-app-accounts-to-Zapier"
+        },
+        {
+          "label": "Zapier Help, transferring Zap ownership",
+          "url": "https://help.zapier.com/hc/en-us/articles/15866964413453-Easily-transfer-Zap-ownership-in-bulk"
+        },
+        {
+          "label": "Zapier Terms of Service",
+          "url": "https://zapier.com/legal/terms-of-service"
+        }
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts/power-automate-zapier-or-free-ai-agent.md",
+      "json_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-json/power-automate-zapier-or-free-ai-agent.json",
+      "html_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-html/power-automate-zapier-or-free-ai-agent.html"
+    }
+  ]
+}

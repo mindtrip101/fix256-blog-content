@@ -1,0 +1,80 @@
+<h1>Power Automate, Zapier, or a Free AI Agent? Picking the Safest Way to Automate a Small Office</h1>
+<p>Attackers are exploiting a maximum-severity flaw in UI-TARS, an open-source AI agent from ByteDance. The flaw, CVE-2026-81735, scored 10.0 on the CVSS severity scale. When the agent's add-on servers run in network mode, they accept connections from the network without asking anyone to log in. Anyone who can reach them can run commands or read files. [1] [2]</p>
+<p>A fix was posted on GitHub, but it never reached npm, where people download the packages. Three npm packages still ship the flaw, and the GitHub project is now archived. [1] [2] That's the trouble with installing a tool just to try it. Somebody has to keep it patched, and sometimes that somebody turns out to be you.</p>
+<p>If you run a small law office, a tax or CPA practice, or another small business here in the Hudson Valley, automation can take care of repetitive work, like saving email attachments to the right client folder. Before you connect an automation tool to your email or client files, compare the options on four points.</p>
+<h2>Three ways to automate, compared</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Microsoft Power Automate</th>
+<th>Zapier</th>
+<th>Free or open-source AI agent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who maintains and updates it?</td>
+<td>Microsoft maintains Power Automate and rolls out weekly security and service updates. [3]</td>
+<td>Zapier runs workflows on its own servers and handles platform security. [4] [5]</td>
+<td>Varies by project. If you install it yourself, your office or IT provider needs to watch for and install updates.</td>
+</tr>
+<tr>
+<td>How does sign-in work?</td>
+<td>You sign in with a Microsoft work account. Admins can require multifactor authentication (MFA) through Microsoft Entra ID. [6] [7]</td>
+<td>Create a Zapier account, ideally with a work email address. Two-factor authentication is available on every Zapier plan. [17] Single sign-on through your identity provider is an Enterprise feature. [5] [8]</td>
+<td>Depends on the tool. Check whether it supports MFA and single sign-on. UI-TARS, for example, had add-on servers with no login. [1]</td>
+</tr>
+<tr>
+<td>Where does the data go?</td>
+<td>Microsoft stores it in Azure datacenters in the region selected for your organization. [9]</td>
+<td>Zapier stores data on Amazon Web Services in the United States. [5] [10]</td>
+<td>Depends on the tool and setup. Find out what stays on your computer and what is sent to an outside AI service.</td>
+</tr>
+<tr>
+<td>Who owns or controls the data and connections?</td>
+<td>Microsoft says you own your data. Your admins can limit which apps are connected and reassign flows when an owner leaves. [11] [12] [13]</td>
+<td>Zapier says you own your data and choose which apps to connect. Workflows use the app connections you set up. [14] [15]</td>
+<td>Check the project's license and terms. Whoever holds the keys and passwords controls what the agent can reach.</td>
+</tr>
+</tbody>
+</table>
+<h2>What this means for your office</h2>
+<p>Both Power Automate and Zapier take the upkeep of the service itself off your plate. If your office already uses Microsoft 365, Power Automate lets you manage sign-ins with the same work accounts. [6] [7] Zapier can work well if you use a mix of apps from different companies. Just check which Zapier features your account actually includes, and look at your AI data settings. Zapier says some customers need to opt out of having their data used to train AI models. [5]</p>
+<p>With either service, don't build office automations on one person's personal account, and add a backup owner. If a Power Automate flow owner leaves, the flow can fail when it depends on that person's connections. [13] In Zapier, transferring a Classic Zap doesn't share its app connections with the new owner. [16]</p>
+<p>A free AI agent is a different decision because agents vary so much. Some can operate a computer themselves. [2] Ask who maintains it, when it was last updated, and what it can read or change. If nobody can answer, keep client data away from it. For a simple task that repeats the same way every time, a basic automation with fixed steps is usually the easier choice to manage.</p>
+<h2>One-page approval rule for any new automation or AI agent</h2>
+<p>Get approval before anyone installs an automation or AI agent on a work computer or connects one to office accounts. Fill this out once for each tool.</p>
+<ul>
+<li><strong>Who is requesting it:</strong> Name and role of the staff member, and the task they want to automate.</li>
+<li><strong>Who approves it:</strong> The business owner, managing partner, or someone they name. IT checks the setup first. Record the date approved.</li>
+<li><strong>Business account only:</strong> Use company accounts for the tool and every app it connects to. No personal email or personal accounts.</li>
+<li><strong>MFA on:</strong> Turn on multifactor authentication wherever the tool and its connected apps support it. If the tool has no login, don't approve it as is.</li>
+<li><strong>Data it may touch:</strong> List the specific folders, inboxes, and apps it can use, and whether it can only read them or also change them. Everything else is off limits. Write down where that data is stored or sent.</li>
+<li><strong>Owner named:</strong> One person is responsible for the tool, its updates, and its errors. Name a backup for when that person is out or leaves.</li>
+<li><strong>Review date:</strong> Set a date, such as 90 days from today, to confirm the tool is still needed, still updated, and still limited to the right data.</li>
+<li><strong>How to turn it off:</strong> Write down who stops the tool, removes its app connections and keys, deletes stored data, and uninstalls it.</li>
+</ul>
+<h2>Start small</h2>
+<p>Pick one low-risk task, test it with non-sensitive files, and watch what happens before you give it more access.</p>
+<p>Book a free 20-minute call: <a href="https://calendar.app.google/jJf25UeTNo1npcAT9">https://calendar.app.google/jJf25UeTNo1npcAT9</a></p>
+<h2>Sources</h2>
+<ol>
+<li>The Hacker News: <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</a></li>
+<li>SecurityWeek: <a href="https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/">https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/</a></li>
+<li>Microsoft Learn, Power Platform updates and maintenance: <a href="https://learn.microsoft.com/en-us/power-platform/admin/policies-communications">https://learn.microsoft.com/en-us/power-platform/admin/policies-communications</a></li>
+<li>Zapier Help, What is Zapier: <a href="https://help.zapier.com/hc/en-us/articles/37518970271245-What-is-Zapier">https://help.zapier.com/hc/en-us/articles/37518970271245-What-is-Zapier</a></li>
+<li>Zapier Security and Compliance: <a href="https://zapier.com/security-compliance">https://zapier.com/security-compliance</a></li>
+<li>Microsoft Learn, Power Automate sign in: <a href="https://learn.microsoft.com/en-us/power-automate/sign-up-sign-in">https://learn.microsoft.com/en-us/power-automate/sign-up-sign-in</a></li>
+<li>Microsoft Learn, Power Platform identity and access management: <a href="https://learn.microsoft.com/en-us/power-platform/guidance/adoption/conditional-access">https://learn.microsoft.com/en-us/power-platform/guidance/adoption/conditional-access</a></li>
+<li>Zapier Help, single sign-on with SAML: <a href="https://help.zapier.com/hc/en-us/articles/8496279747085-Set-up-single-sign-on-with-SAML">https://help.zapier.com/hc/en-us/articles/8496279747085-Set-up-single-sign-on-with-SAML</a></li>
+<li>Microsoft Learn, Power Platform data residency: <a href="https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency">https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency</a></li>
+<li>Zapier Data Privacy Overview: <a href="https://zapier.com/legal/data-privacy">https://zapier.com/legal/data-privacy</a></li>
+<li>Microsoft Trust Center, data management: <a href="https://www.microsoft.com/en-us/trust-center/privacy/data-management">https://www.microsoft.com/en-us/trust-center/privacy/data-management</a></li>
+<li>Microsoft Learn, Power Platform data policies: <a href="https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention">https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention</a></li>
+<li>Microsoft Learn, managing Power Automate flows when the owner leaves: <a href="https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org">https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/flow-management/manage-orphan-flow-when-owner-leaves-org</a></li>
+<li>Zapier data pledge to customers: <a href="https://zapier.com/legal/customer-data-pledge">https://zapier.com/legal/customer-data-pledge</a></li>
+<li>Zapier Help, connecting app accounts: <a href="https://help.zapier.com/hc/en-us/articles/8496258785421-Connect-your-app-accounts-to-Zapier">https://help.zapier.com/hc/en-us/articles/8496258785421-Connect-your-app-accounts-to-Zapier</a></li>
+<li>Zapier Help, transferring Zap ownership: <a href="https://help.zapier.com/hc/en-us/articles/15866964413453-Easily-transfer-Zap-ownership-in-bulk">https://help.zapier.com/hc/en-us/articles/15866964413453-Easily-transfer-Zap-ownership-in-bulk</a></li>
+<li>Zapier Terms of Service: <a href="https://zapier.com/legal/terms-of-service">https://zapier.com/legal/terms-of-service</a></li>
+</ol>
