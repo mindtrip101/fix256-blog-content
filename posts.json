@@ -1,7 +1,7 @@
 {
   "site": "https://www.fix256.com",
   "feed": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts.json",
-  "generated_at": "2026-12-30T15:19:49Z",
+  "generated_at": "2026-12-30T19:43:26Z",
   "posts": [
     {
       "title": "Power Automate, Zapier, or a Free AI Agent? Picking the Safest Way to Automate a Small Office",
@@ -82,6 +82,17 @@
       "markdown_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts/power-automate-zapier-or-free-ai-agent.md",
       "json_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-json/power-automate-zapier-or-free-ai-agent.json",
       "html_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-html/power-automate-zapier-or-free-ai-agent.html"
+    },
+    {
+      "title": "SMTP Basic Auth Shutoff: What Small Offices Should Do",
+      "slug": "microsoft-365-smtp-basic-auth-shutoff-2027",
+      "date": "2026-12-30",
+      "description": "Microsoft will turn off SMTP basic authentication in Exchange Online starting late January 2027. Learn how to keep scanner and app email working.",
+      "path": "/blog/microsoft-365-smtp-basic-auth-shutoff-2027",
+      "sources": [],
+      "markdown_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts/microsoft-365-smtp-basic-auth-shutoff-2027.md",
+      "json_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-json/microsoft-365-smtp-basic-auth-shutoff-2027.json",
+      "html_url": "https://raw.githubusercontent.com/mindtrip101/fix256-blog-content/main/posts-html/microsoft-365-smtp-basic-auth-shutoff-2027.html"
     }
   ]
 }
